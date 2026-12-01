@@ -26,8 +26,6 @@
       deploymentId: '63becdb7-fb7c-463c-a28f-1e32b4ac25ae'
     });
   </script>
-  <!-- Inscreve-se em Messenger.ready antes de inicializar os controles. -->
-  <script src="js/messenger.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -41,7 +39,6 @@
         <a href="#temas">Temas de consulta</a>
         <a href="#como-funciona">Como funciona</a>
       </nav>
-      <button class="button button-outline" type="button" data-messenger-open disabled>Iniciar atendimento</button>
     </div>
   </header>
 
@@ -52,11 +49,7 @@
           <p class="eyebrow hero-eyebrow">IOB CONSULTORIA · ATENDIMENTO DIGITAL</p>
           <h1 id="hero-title">Sua rotina trabalhista, <span>mais simples.</span></h1>
           <p class="hero-description">Esclareça dúvidas sobre legislação trabalhista e previdenciária com o apoio do nosso assistente virtual. Um canal de consulta para profissionais de RH, departamento pessoal e contabilidade.</p>
-          <button class="button button-primary" type="button" data-messenger-open disabled>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-4.1A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
-            Falar com o assistente virtual <span aria-hidden="true">→</span>
-          </button>
-          <p class="messenger-status" id="messenger-status" role="status" aria-live="polite">Carregando o canal de atendimento…</p>
+          <p class="messenger-hint">Utilize o chat disponível nesta página para iniciar sua consulta.</p>
           <noscript><p>Ative o JavaScript no navegador para utilizar o atendimento.</p></noscript>
         </div>
         <aside class="hero-panel" aria-label="Sugestões de perguntas">
@@ -72,7 +65,6 @@
               <li><span aria-hidden="true">02</span> Quais são as regras de horas extras?</li>
               <li><span aria-hidden="true">03</span> Quais os tipos de rescisão contratual?</li>
             </ul>
-            <button class="button button-panel" type="button" data-messenger-open disabled>Abrir atendimento <span aria-hidden="true">→</span></button>
           </div>
           <p class="panel-note">As perguntas são exemplos, não respostas do assistente.</p>
         </aside>
@@ -109,7 +101,7 @@
       <div class="container how-grid">
         <div><p class="eyebrow">ATENDIMENTO DIGITAL</p><h2 id="how-title">Como funciona?</h2><p>Descreva sua dúvida diretamente no chat.</p></div>
         <ol class="steps">
-          <li><span>1</span><div><h3>Abra o atendimento</h3><p>Use um dos botões desta página ou o ícone do Messenger, se disponível.</p></div></li>
+          <li><span>1</span><div><h3>Abra o atendimento</h3><p>Utilize o chat desta página. Caso esteja minimizado, selecione o ícone do Messenger.</p></div></li>
           <li><span>2</span><div><h3>Envie sua pergunta</h3><p>Explique o contexto de forma objetiva, sem informar dados pessoais desnecessários.</p></div></li>
           <li><span>3</span><div><h3>Continue a consulta</h3><p>Interaja com o assistente e valide informações importantes antes de tomar decisões.</p></div></li>
         </ol>
