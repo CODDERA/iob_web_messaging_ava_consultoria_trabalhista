@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Canal de atendimento virtual para dúvidas trabalhistas e previdenciárias.">
+  <title>Consultoria Trabalhista | IOB</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Genesys Cloud Web Messaging: snippet fornecido para este deployment. -->
+  <script type="text/javascript" charset="utf-8">
+    (function (g, e, n, es, ys) {
+      g['_genesysJs'] = e;
+      g[e] = g[e] || function () {
+        (g[e].q = g[e].q || []).push(arguments);
+      };
+      g[e].t = 1 * new Date();
+      g[e].c = es;
+      ys = document.createElement('script');
+      ys.async = 1;
+      ys.src = n;
+      ys.charset = 'utf-8';
+      document.head.appendChild(ys);
+    })(window, 'Genesys', 'https://apps.mypurecloud.com/genesys-bootstrap/genesys.min.js', {
+      environment: 'prod',
+      deploymentId: '63becdb7-fb7c-463c-a28f-1e32b4ac25ae'
+    });
+  </script>
+  <!-- Inscreve-se em Messenger.ready antes de inicializar os controles. -->
+  <script src="js/messenger.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="IOB Consultoria, início">
+        <span class="brand-name">iob<span class="brand-dot">.</span></span>
+        <span class="brand-label">Consultoria<br>Trabalhista</span>
+      </a>
+      <nav class="navigation" aria-label="Navegação principal">
+        <a href="#temas">Temas de consulta</a>
+        <a href="#como-funciona">Como funciona</a>
+      </nav>
+      <button class="button button-outline" type="button" data-messenger-open disabled>Iniciar atendimento</button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">IOB CONSULTORIA · ATENDIMENTO DIGITAL</p>
+          <h1 id="hero-title">Sua rotina trabalhista, <span>mais simples.</span></h1>
+          <p class="hero-description">Esclareça dúvidas sobre legislação trabalhista e previdenciária com o apoio do nosso assistente virtual. Um canal de consulta para profissionais de RH, departamento pessoal e contabilidade.</p>
+          <button class="button button-primary" type="button" data-messenger-open disabled>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-4.1A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h8M8 14h5"/></svg>
+            Falar com o assistente virtual <span aria-hidden="true">→</span>
+          </button>
+          <p class="messenger-status" id="messenger-status" role="status" aria-live="polite">Carregando o canal de atendimento…</p>
+          <noscript><p>Ative o JavaScript no navegador para utilizar o atendimento.</p></noscript>
+        </div>
+        <aside class="hero-panel" aria-label="Sugestões de perguntas">
+          <div class="panel-header">
+            <span class="panel-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-4.1A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h8M8 14h5"/></svg></span>
+            <div><p class="panel-title">Consultoria trabalhista</p><p class="panel-subtitle">Assistente virtual com IA</p></div>
+          </div>
+          <div class="panel-content">
+            <p class="panel-intro">O que você gostaria de consultar hoje?</p>
+            <p class="panel-hint">Exemplos de perguntas para enviar no chat:</p>
+            <ul class="example-list">
+              <li><span aria-hidden="true">01</span> Como funciona o cálculo de férias?</li>
+              <li><span aria-hidden="true">02</span> Quais são as regras de horas extras?</li>
+              <li><span aria-hidden="true">03</span> Quais os tipos de rescisão contratual?</li>
+            </ul>
+            <button class="button button-panel" type="button" data-messenger-open disabled>Abrir atendimento <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="panel-note">As perguntas são exemplos, não respostas do assistente.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="temas" aria-labelledby="topics-title">
+      <div class="section-heading">
+        <p class="eyebrow">TEMAS DE CONSULTA</p>
+        <h2 id="topics-title">Apoio para o seu dia a dia</h2>
+        <p>Conheça alguns assuntos que você pode apresentar ao assistente.</p>
+      </div>
+      <div class="topics-grid">
+        <article class="topic-card">
+          <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+          <h3>Legislação trabalhista</h3><p>CLT, contratos de trabalho, admissões e obrigações do empregador.</p>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h6"/></svg></span>
+          <h3>Férias e jornada</h3><p>Períodos de descanso, banco de horas, jornadas e horas extras.</p>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="13" rx="2"/><path d="M4 10h16M8 15h3M15 15h1"/></svg></span>
+          <h3>Folha de pagamento</h3><p>Verbas trabalhistas, descontos, décimo terceiro e encargos.</p>
+        </article>
+        <article class="topic-card">
+          <span class="topic-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 6v6c0 4.5-3.5 7.5-8 9-4.5-1.5-8-4.5-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3>Rescisão e previdência</h3><p>Desligamentos, FGTS, INSS e benefícios previdenciários.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="how-section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container how-grid">
+        <div><p class="eyebrow">ATENDIMENTO DIGITAL</p><h2 id="how-title">Como funciona?</h2><p>Descreva sua dúvida diretamente no chat.</p></div>
+        <ol class="steps">
+          <li><span>1</span><div><h3>Abra o atendimento</h3><p>Use um dos botões desta página ou o ícone do Messenger, se disponível.</p></div></li>
+          <li><span>2</span><div><h3>Envie sua pergunta</h3><p>Explique o contexto de forma objetiva, sem informar dados pessoais desnecessários.</p></div></li>
+          <li><span>3</span><div><h3>Continue a consulta</h3><p>Interaja com o assistente e valide informações importantes antes de tomar decisões.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>IOB Consultoria Trabalhista</strong><br>Ambiente demonstrativo de atendimento digital.</p>
+      <p>Respostas de IA podem conter imprecisões. Não compartilhe senhas ou dados sensíveis.</p>
+      <a href="https://iob.com.br/iob-consultoria/" target="_blank" rel="noopener noreferrer">Conheça a IOB Consultoria ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
